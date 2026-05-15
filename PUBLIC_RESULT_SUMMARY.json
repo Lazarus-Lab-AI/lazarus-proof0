@@ -65,6 +65,6 @@
     "submitted": 500
   },
   "statement": "Lazarus Proof-0 achieved 469/500, or 93.8%, on a local official-compatible SWE-bench Verified full-500 harness run dated 2026-05-15.",
-  "status": "black_box_summary",
+  "status": "public_summary",
   "title": "Lazarus Proof-0"
 }
