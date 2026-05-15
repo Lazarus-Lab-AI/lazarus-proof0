@@ -1,0 +1,70 @@
+{
+  "ai_system": "Lazarus Proof-0",
+  "benchmark": "SWE-bench Verified",
+  "caveat": "This is a local official-compatible result, not yet an official leaderboard entry or third-party attested result.",
+  "creator": "Lance Duncan",
+  "date": "2026-05-15",
+  "evidence_hashes": [
+    {
+      "id": "evidence_hash_001",
+      "sha256": "49a73be7188f8982d6448ada8595a08e1d613919165ce78ff3bf4c968e976514",
+      "status": "withheld_for_controlled_review"
+    },
+    {
+      "id": "evidence_hash_002",
+      "sha256": "67a24dcfb85f219b5d8bc1029d45fd1a7e6abc2b22c458032305f976078e5621",
+      "status": "withheld_for_controlled_review"
+    },
+    {
+      "id": "evidence_hash_003",
+      "sha256": "caf1da8368abd772f5b7b01fdd7a7597a83ed94bb564de3fc802a2d6a8cc5ef4",
+      "status": "withheld_for_controlled_review"
+    },
+    {
+      "id": "evidence_hash_004",
+      "sha256": "647a51145e2be1e07cb133bbc83466d4292d9b7c4b05f31f17fb28753e536b7c",
+      "status": "withheld_for_controlled_review"
+    },
+    {
+      "id": "evidence_hash_005",
+      "sha256": "4697a708d3fd927ccb1865bd3051a7ff3b116576d1415ce9c01074fc242056d6",
+      "status": "withheld_for_controlled_review"
+    },
+    {
+      "id": "evidence_hash_006",
+      "sha256": "7ee6320efd256ed6d212a441000ca75480da29e75b382278d19cf84eb8b678f1",
+      "status": "withheld_for_controlled_review"
+    }
+  ],
+  "not_claiming": [
+    "official leaderboard entry",
+    "third-party attestation",
+    "500/500 result",
+    "zero-error run",
+    "public comparison victory",
+    "standalone reproduction from this folder",
+    "implementation disclosure"
+  ],
+  "project": "Lazarus",
+  "publisher": "Lazarus Lab",
+  "result": {
+    "diagnostic": {
+      "completed": 492,
+      "percent": 95.3,
+      "resolved": 469
+    },
+    "empty_submissions": 0,
+    "harness_completed": 492,
+    "harness_or_setup_errors": 8,
+    "incomplete_submissions": 0,
+    "strict": {
+      "percent": 93.8,
+      "resolved": 469,
+      "total": 500
+    },
+    "submitted": 500
+  },
+  "statement": "Lazarus Proof-0 achieved 469/500, or 93.8%, on a local official-compatible SWE-bench Verified full-500 harness run dated 2026-05-15.",
+  "status": "black_box_summary",
+  "title": "Lazarus Proof-0"
+}
